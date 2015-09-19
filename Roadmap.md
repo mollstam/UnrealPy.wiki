@@ -7,4 +7,6 @@ Here's a somewhat maintained dump of the task at hand to get from Unreal to Pyth
 * `TArray<>`
 * :green_apple: `FName`
 * `FModuleManager`
-* `FAssetRegistryModule`, `IAssetRegistry`
+* `FAssetRegistryModule`, `IAssetRegistry` to read `.uasset` and `.umap` from disk
+* `UObject`, `UProperty` manipulation
+* Kismet2 editor and graph manipulation. `UK2Node`, `UEdGraph` etc
