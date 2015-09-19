@@ -18,7 +18,7 @@ Here's a somewhat maintained dump of the task at hand to get from Unreal to Pyth
 * :green_apple: Done
 
 ### Other Stuff
-* Tests
+* Testing framework, automatically cython+compile when needed
 * Setup tools and pip
 * Maintain functionality for UnrealPyEmbed plugin :grimacing:
 
