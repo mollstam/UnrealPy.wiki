@@ -12,12 +12,13 @@ Here's a somewhat maintained dump of the task at hand to get from Unreal to Pyth
 * `UObject`, `UProperty` manipulation
 * Kismet2 editor and graph manipulation. `UK2Node`, `UEdGraph` etc
 
+***
+
+* :honey_pot: Started
+* :green_apple: Done
+
 ### Other Stuff
 * Tests
 * Setup tools and pip
 * Maintain functionality for UnrealPyEmbed plugin :grimacing:
 
-***
-
-* :honey_pot: Started
-* :green_apple: Done
