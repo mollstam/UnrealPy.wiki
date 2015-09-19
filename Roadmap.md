@@ -1,5 +1,6 @@
 Here's a somewhat maintained dump of the task at hand to get from Unreal to Python API
 
+### API
 * Basic types
     * :honey_pot: `uint8`, `uint16`, `uint32`, `uint64`, `int8`, `int16`, `int32`, `int64`
     * :honey_pot: `ANSICHAR`, `CHAR8`, `CHAR16`, `CHAR32`
@@ -11,6 +12,10 @@ Here's a somewhat maintained dump of the task at hand to get from Unreal to Pyth
 * `UObject`, `UProperty` manipulation
 * Kismet2 editor and graph manipulation. `UK2Node`, `UEdGraph` etc
 
+### Other Stuff
+* Tests
+* Setup tools and pip
+* Maintain functionality for UnrealPyEmbed plugin :grimacing:
 
 ***
 
